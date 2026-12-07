@@ -1,24 +1,55 @@
 # Gabriel Carvalho
 
-Sou um estudante de analise e desenvolvimento de sistemas apaixonado por criar soluções eficientes, com foco em backend e análise de dados. Tenho proficiência em TypeScript e React.js, sempre buscando aprimorar minhas habilidades e explorar novas tecnologias. Autodidata e curioso, gosto de enfrentar desafios e aprender continuamente.
-</br>
+Estudante de Banco de Dados na FATEC São José dos Campos, com foco em **Inteligência Artificial aplicada, backend, arquitetura de dados e automação**.
 
-> “Do, or do not. There is no “try” — Yoda
+Desenvolvo soluções com LLMs, agentes de IA e arquiteturas RAG, integrando modelos de linguagem a sistemas backend e bancos de dados. Também estudo SQL, pipelines de ETL e análise de dados.
 
+> “Do, or do not. There is no ‘try.’” — Yoda
 
+## 🚀 Áreas de interesse
 
-# 💻 My skills
+- Inteligência Artificial aplicada: LLMs, agentes e RAG
+- Desenvolvimento backend e APIs
+- Bancos relacionais, não relacionais e vetoriais
+- Arquitetura de dados, SQL e pipelines de ETL
+- Automação e análise de dados
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+## 💻 Tecnologias
 
-# 🌐 Socials:
+**Linguagens e desenvolvimento**
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/gabryellokura/?hl=pt-br) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-carvalho-30598b292/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-#  Stats:
+**Dados e ferramentas**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white)
+![RAG e LLMs](https://img.shields.io/badge/RAG%20%26%20LLMs-6B4EFF?style=for-the-badge)
+
+## 🌐 Portfólio e contato
+
+- Portfólio: [gabriel-carv-portfolio.vercel.app](https://gabriel-carv-portfolio.vercel.app/)
+- GitHub: [@Gabriecarvalho](https://github.com/Gabriecarvalho)
+- LinkedIn: [Gabriel Carvalho](https://www.linkedin.com/in/gabriel-carvalho-87569336a/)
+- Instagram: [@gabryellokura](https://www.instagram.com/gabryellokura/?hl=pt-br)
+
+## 📊 GitHub
+
 <div>
   <a href="https://github.com/Gabriecarvalho">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gabriecarvalho&show_icons=true&theme=dark&include_all_commits=true&count_private=true" aling="left"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriecarvalho&layout=compact&langs_count=7&theme=dark" align="right" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Gabriecarvalho&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Gabriel" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriecarvalho&layout=compact&langs_count=7&theme=dark" alt="Linguagens mais usadas por Gabriel" />
   </a>
 </div>
+
