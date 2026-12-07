@@ -48,8 +48,7 @@ Desenvolvo soluções com LLMs, agentes de IA e arquiteturas RAG, integrando mod
 
 <div>
   <a href="https://github.com/Gabriecarvalho">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Gabriecarvalho&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Gabriel" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabriecarvalho&layout=compact&langs_count=7&theme=dark" alt="Linguagens mais usadas por Gabriel" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabriecarvalho&theme=github_dark" alt="Resumo das estatísticas do GitHub de Gabriel" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gabriecarvalho&theme=github_dark" alt="Linguagens usadas nos repositórios de Gabriel" />
   </a>
 </div>
-
